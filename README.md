@@ -70,4 +70,4 @@ A real-time translation and transcription tool leveraging AI to bridge language 
   <a href="https://ko-fi.com/cyberofficial"><img src="https://img.shields.io/badge/Support_me-Ko--fi-F16061?style=flat-square&logo=ko-fi&logoColor=white" alt="Kofi"/></a>
 </p>
 
-> ⚠️ **Note:** I do not participate in crypto, NFTs, or web3 projects. Please be cautious of impersonators.
+> ⚠️ **Note:** I do not participate in crypto, NFTs, or web3 projects as of this moment in time. Please be cautious of impersonators.
